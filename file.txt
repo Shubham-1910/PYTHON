@@ -1,0 +1,9 @@
+IITM projects rubric thoda formal hota hai: 
+clear problem statement, EDA, baseline vs improved models, proper plots,
+ aur likhi hui report; is style ki practice college projects me bhi karne
+  ki koshish karo.
+​
+
+Data cleaning, visualization,
+ and Git usage IITM side pe bhi important hain,
+  to college ke assignments banaate waqt hi in tools ka use habitual bana.
